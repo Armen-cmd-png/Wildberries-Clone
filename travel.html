@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="wild.html">WB</a>
+            </div>
+
+            <nav class="navbar">
+                <h2 class="travel">TRAVEL</h2>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#">Wibes</a></li>
+                    <li class="nav-item"><a href="hotel.html">Отели</a></li>
+                    <li class="nav-item"><a href="travel.html">Авиабилеты</a></li>
+                    <li class="nav-item"><a href="#">Бренды</a></li>
+                    <li class="nav-item"><a href="#">Новостройки</a></li>
+                    <li class="nav-item"><a href="#">для бизнеса</a></li>
+                    <li class="nav-item"><a href="#">Работа в WB</a></li>
+                </ul>
+
+                <div class="search">
+                    <input type="search" id="search" placeholder="Найти на Wildberries" />
+                    <i class="fa-solid fa-camera"></i>
+                </div>
+            </nav>
+            <div class="header-actions">
+                <div class="burger" id="burger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <div id="login-modal" class="login-modal">
+        <div class="login-content">
+            <span class="login-close">&times;</span>
+            <h2>Войти или создать профиль</h2>
+
+            <div class="phone-input-container">
+                <div class="country-selector">
+                    <select id="country-code">
+                        <option value="+374" data-flag="🇦🇲">+374 AM</option>
+                        <option value="+7" data-flag="🇷🇺">+7 RU</option>
+                        <option value="+995" data-flag="🇬🇪">+995 GE</option>
+                        <option value="+1" data-flag="🇺🇸">+1 US</option>
+                        <option value="+375" data-flag="🇧🇾">+375 BY</option>
+                        <option value="+380" data-flag="🇺🇦">+380 UA</option>
+                        <option value="+371" data-flag="🇱🇻">+371 LV</option>
+                        <option value="+372" data-flag="🇪🇪">+372 EE</option>
+                        <option value="+370" data-flag="🇱🇹">+370 LT</option>
+                        <option value="+49" data-flag="🇩🇪">+49 DE</option>
+                        <option value="+33" data-flag="🇫🇷">+33 FR</option>
+                        <option value="+44" data-flag="🇬🇧">+44 GB</option>
+                    </select>
+                </div>
+                <input type="tel" id="phone-number" placeholder="Введите номер телефона" maxlength="15" />
+            </div>
+            <button id="get-code-btn" class="get-code-btn">Получить код</button>
+            <div class="login-agreement">
+                <p>
+                    Нажимая на кнопку, я соглашаюсь с
+                    <a href="#">правилами пользования</a> торговой площадкой и
+                    <a href="#">политикой конфиденциальности</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <section class="product-section travel-section">
+        <div class="product-container">
+            <!-- card 1 -->
+            <div class="card travel-card">
+                <img src="travel-image/t1.jpeg" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 3 882 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Адлер</h5>
+                    </div>
+                </div>
+            </div>
+            <!-- card 2 -->
+            <div class="card">
+                <img src="travel-image/t2.png" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 2 972 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Санкт-Петербург</h5>
+                    </div>
+                </div>
+            </div>
+            <!-- card 3 -->
+            <div class="card">
+                <img src="travel-image/t3.jpg" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 2 772 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Казань</h5>
+                    </div>
+                </div>
+            </div>
+            <!-- card 4 -->
+            <div class="card">
+                <img src="travel-image/t4.jpg" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 6 958 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Стамбул</h5>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card 5 -->
+            <div class="card">
+                <img src="travel-image/t5.webp" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 2 540 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Шарм-эл-Шейх</h5>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card 6 -->
+            <div class="card">
+                <img src="travel-image/t6.webp" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 1 235 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Псков</h5>
+                    </div>
+                </div>
+            </div>
+            <!-- card 1 -->
+            <div class="card">
+                <img src="travel-image/t1.jpeg" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 3 882 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Адлер</h5>
+                    </div>
+                </div>
+            </div>
+            <!-- card 2 -->
+            <div class="card">
+                <img src="travel-image/t2.png" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 2 972 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Санкт-Петербург</h5>
+                    </div>
+                </div>
+            </div>
+            <!-- card 3 -->
+            <div class="card">
+                <img src="travel-image/t3.jpg" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 2 772 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Казань</h5>
+                    </div>
+                </div>
+            </div>
+            <!-- card 4 -->
+            <div class="card">
+                <img src="travel-image/t4.jpg" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 6 958 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Стамбул</h5>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card 5 -->
+            <div class="card">
+                <img src="travel-image/t5.webp" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 2 540 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Шарм-эл-Шейх</h5>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card 6 -->
+            <div class="card">
+                <img src="travel-image/t6.webp" alt="" />
+                <div class="about">
+                    <div class="price">
+                        <p>От 1 235 ₽</p>
+                    </div>
+                    <div class="name">
+                        <h5>Псков</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking-section">
+  <h2>Забронировать путешествие</h2>
+  <form class="booking-form">
+    <div class="form-group">
+      <label for="destination">Место назначения</label>
+      <input type="text" id="destination" placeholder="Введите город или страну" required>
+    </div>
+
+    <div class="form-group">
+      <label for="checkin">Дата заезда</label>
+      <input type="date" id="checkin" required>
+    </div>
+
+    <div class="form-group">
+      <label for="checkout">Дата выезда</label>
+      <input type="date" id="checkout" required>
+    </div>
+
+    <div class="form-group">
+      <label for="time">Время вылета</label>
+      <input type="time" id="time">
+    </div>
+
+    <div class="form-group">
+      <label for="guests">Количество человек</label>
+      <select id="guests">
+        <option value="1">1 человек</option>
+        <option value="2">2 человека</option>
+        <option value="3">3 человека</option>
+        <option value="4">4 человека</option>
+        <option value="5">5+</option>
+      </select>
+    </div>
+
+    <button type="submit" class="book-btn">Забронировать</button>
+  </form>
+</section>
+
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Покупателям</h4>
+                <ul>
+                    <li><a href="#">Как сделать заказ</a></li>
+                    <li><a href="#">Способы оплаты</a></li>
+                    <li><a href="#">Доставка</a></li>
+                    <li><a href="#">Возврат товара</a></li>
+                    <li><a href="#">Возврат денег</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Компания</h4>
+                <ul>
+                    <li><a href="#">О нас</a></li>
+                    <li><a href="#">Реквизиты</a></li>
+                    <li><a href="#">Пресс-центр</a></li>
+                    <li><a href="#">Вакансии</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Мы в соцсетях</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <div class="contact-info">
+                    <p>+7 (495) 123-45-67</p>
+                    <p>Москва, ул. Примерная, 123</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Wildberries. Все права защищены</p>
+        </div>
+    </footer>
+
+    <script src="js.js"></script>
+</body>
+
+</html>
