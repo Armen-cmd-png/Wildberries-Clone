@@ -1,19 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
     <link rel="stylesheet" href="style.css" />
     <title>Wildberries</title>
-</head>
-<body>
+  </head>
+  <body>
     <header>
-        <div class="header-container">
-            <div class="logo">
-                <a href="wild.html">WB</a>
-            </div>
-            <!-- <div class="language-selector">
+      <div class="header-container">
+        <div class="logo">
+          <a href="index.html">WB</a>
+        </div>
+        <!-- <div class="language-selector">
                 <div class="custom-select">
                     <div class="select-trigger">
                         <img src="language/pngwing.com.png" alt="Русский" />
@@ -42,473 +45,486 @@
                 </select>
             </div> -->
 
-            <nav class="navbar">
-                <ul class="nav-menu">
-                    <li class="nav-item"><a href="#">Wibes</a></li>
-                    <li class="nav-item"><a href="hotel.html">Отели</a></li>
-                    <li class="nav-item"><a href="travel.html">Авиабилеты</a></li>
-                    <li class="nav-item"><a href="#">Туры</a></li>
-                    <li class="nav-item"><a href="#">Бренды</a></li>
-                    <li class="nav-item"><a href="#">Новостройки</a></li>
-                    <li class="nav-item"><a href="#">для бизнеса</a></li>
-                    <li class="nav-item"><a href="#">Работа в WB</a></li>
-                </ul>
+        <nav class="navbar">
+          <ul class="nav-menu">
+            <li class="nav-item"><a href="#">Wibes</a></li>
+            <li class="nav-item"><a href="hotel.html">Отели</a></li>
+            <li class="nav-item"><a href="travel.html">Авиабилеты</a></li>
+            <li class="nav-item"><a href="#">Туры</a></li>
+            <li class="nav-item"><a href="#">Бренды</a></li>
+            <li class="nav-item"><a href="#">Новостройки</a></li>
+            <li class="nav-item"><a href="#">для бизнеса</a></li>
+            <li class="nav-item"><a href="#">Работа в WB</a></li>
+          </ul>
 
-                <div class="search">
-                    <input type="search" id="search" placeholder="Найти на Wildberries" />
-                    <i class="fa-solid fa-camera"></i>
-                </div>
-            </nav>
+          <div class="search">
+            <input
+              type="search"
+              id="search"
+              placeholder="Найти на Wildberries"
+            />
+            <i class="fa-solid fa-camera"></i>
+          </div>
+        </nav>
 
-            <div class="header-actions">
-                <div class="icons">
-                    <div class="place">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <p>Адреса</p>
-                    </div>
-                    <div class="user">
-                        <i class="fa-solid fa-user"></i>
-                        <p>Войти</p>
-                    </div>
-                    <div class="cart">
-                        <i class="fa-solid fa-cart-shopping"></i>
-                        <p>Корзина</p>
-                        <span id="cart-count">0</span>
-                    </div>
-                </div>
-
-                <div class="burger" id="burger">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </div>
+        <div class="header-actions">
+          <div class="icons">
+            <div class="place">
+              <i class="fa-solid fa-location-dot"></i>
+              <p>Адреса</p>
             </div>
+            <div class="user">
+              <i class="fa-solid fa-user"></i>
+              <p>Войти</p>
+            </div>
+            <div class="cart">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <p>Корзина</p>
+              <span id="cart-count">0</span>
+            </div>
+          </div>
+
+          <div class="burger" id="burger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
         </div>
+      </div>
     </header>
 
     <div id="login-modal" class="login-modal">
-        <div class="login-content">
-            <span class="login-close">&times;</span>
-            <h2>Войти или создать профиль</h2>
+      <div class="login-content">
+        <span class="login-close">&times;</span>
+        <h2>Войти или создать профиль</h2>
 
-            <div class="phone-input-container">
-                <div class="country-selector">
-                    <select id="country-code">
-                        <option value="+374" data-flag="🇦🇲">+374 AM</option>
-                        <option value="+7" data-flag="🇷🇺">+7 RU</option>
-                        <option value="+995" data-flag="🇬🇪">+995 GE</option>
-                        <option value="+1" data-flag="🇺🇸">+1 US</option>
-                        <option value="+375" data-flag="🇧🇾">+375 BY</option>
-                        <option value="+380" data-flag="🇺🇦">+380 UA</option>
-                        <option value="+371" data-flag="🇱🇻">+371 LV</option>
-                        <option value="+372" data-flag="🇪🇪">+372 EE</option>
-                        <option value="+370" data-flag="🇱🇹">+370 LT</option>
-                        <option value="+49" data-flag="🇩🇪">+49 DE</option>
-                        <option value="+33" data-flag="🇫🇷">+33 FR</option>
-                        <option value="+44" data-flag="🇬🇧">+44 GB</option>
-                    </select>
-                </div>
-                <input type="tel" id="phone-number" placeholder="Введите номер телефона" maxlength="15" />
-            </div>
-            <button id="get-code-btn" class="get-code-btn">Получить код</button>
-            <div class="login-agreement">
-                <p>
-                    Нажимая на кнопку, я соглашаюсь с
-                    <a href="#">правилами пользования</a> торговой площадкой и
-                    <a href="#">политикой конфиденциальности</a>
-                </p>
-            </div>
+        <div class="phone-input-container">
+          <div class="country-selector">
+            <select id="country-code">
+              <option value="+374" data-flag="🇦🇲">+374 AM</option>
+              <option value="+7" data-flag="🇷🇺">+7 RU</option>
+              <option value="+995" data-flag="🇬🇪">+995 GE</option>
+              <option value="+1" data-flag="🇺🇸">+1 US</option>
+              <option value="+375" data-flag="🇧🇾">+375 BY</option>
+              <option value="+380" data-flag="🇺🇦">+380 UA</option>
+              <option value="+371" data-flag="🇱🇻">+371 LV</option>
+              <option value="+372" data-flag="🇪🇪">+372 EE</option>
+              <option value="+370" data-flag="🇱🇹">+370 LT</option>
+              <option value="+49" data-flag="🇩🇪">+49 DE</option>
+              <option value="+33" data-flag="🇫🇷">+33 FR</option>
+              <option value="+44" data-flag="🇬🇧">+44 GB</option>
+            </select>
+          </div>
+          <input
+            type="tel"
+            id="phone-number"
+            placeholder="Введите номер телефона"
+            maxlength="15"
+          />
         </div>
+        <button id="get-code-btn" class="get-code-btn">Получить код</button>
+        <div class="login-agreement">
+          <p>
+            Нажимая на кнопку, я соглашаюсь с
+            <a href="#">правилами пользования</a> торговой площадкой и
+            <a href="#">политикой конфиденциальности</a>
+          </p>
+        </div>
+      </div>
     </div>
 
     <div id="cart-modal" class="cart-modal">
-        <div class="cart-content">
-            <span class="close">&times;</span>
-            <h2>Ваша Корзина</h2>
-            <ul id="cart-items"></ul>
-            <div class="cart-total">
-                <p>Итого: <span id="total-price">0</span> ₽</p>
-                <button id="checkout-btn">Оформить заказ</button>
-            </div>
+      <div class="cart-content">
+        <span class="close">&times;</span>
+        <h2>Ваша Корзина</h2>
+        <ul id="cart-items"></ul>
+        <div class="cart-total">
+          <p>Итого: <span id="total-price">0</span> ₽</p>
+          <button id="checkout-btn">Оформить заказ</button>
         </div>
+      </div>
     </div>
 
     <section class="controls">
-        <select id="sort">
-            <option value="default">Сортировка</option>
-            <option value="price-asc">Цена по возрастанию</option>
-            <option value="price-desc">Цена по убыванию</option>
-            <option value="name-asc">Название А-Я</option>
-        </select>
+      <select id="sort">
+        <option value="default">Сортировка</option>
+        <option value="price-asc">Цена по возрастанию</option>
+        <option value="price-desc">Цена по убыванию</option>
+        <option value="name-asc">Название А-Я</option>
+      </select>
 
-        <input type="range" id="price-range" min="0" max="100000" />
+      <input type="range" id="price-range" min="0" max="100000" />
     </section>
 
     <section class="products-section">
-        <div class="container" id="products-container">
-            <!-- card 1 -->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p1.webp" alt="Телевизор" />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">7 528 ₽</p>
-                        <p><del>16 681 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Телевизор 24"HD Ready DLED YaOS, Smart TV, TD24HFBHH11</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,7</p>
-                        <h6>651 оценка</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
+      <div class="container" id="products-container">
+        <!-- card 1 -->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p1.webp" alt="Телевизор" />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">7 528 ₽</p>
+              <p><del>16 681 ₽</del></p>
             </div>
-
-            <!-- card 2 -->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p2.webp" alt="ночник" />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">533 ₽</p>
-                        <p><del>2 000 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Ночник звездное небо проектор космонавт подарок детский</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,8</p>
-                        <h6>нет оценок</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
+            <div class="name">
+              <h5>Телевизор 24"HD Ready DLED YaOS, Smart TV, TD24HFBHH11</h5>
             </div>
-
-            <!-- card 3 -->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p3.webp" alt="airpods pro" />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">1 082 ₽</p>
-                        <p><del>2 000 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Наушники беспроводные на андроид и iPhone</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,7</p>
-                        <h6>651 оценка</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,7</p>
+              <h6>651 оценка</h6>
             </div>
-
-            <!-- card 4 -->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p4.webp" alt="планшет" />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">9 729 ₽</p>
-                        <p><del>21 000 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Планшет андроид с клавиатурой и стилусом игровой 16/1024Гб</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,4</p>
-                        <h6>651 оценка</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
-            </div>
-
-            <!-- card 5 -->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p5.webp" alt="Шапка " />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">625 ₽</p>
-                        <p><del>1 574 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Шапка детская вязаная демисезонная на завязках</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,7</p>
-                        <h6>651 оценка</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
-            </div>
-
-            <!-- card 6 -->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p6.webp" alt="Мультипекарь " />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">2 872 ₽</p>
-                        <p><del>6 500 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Мультипекарь 6 в 1, вафельница электрическая</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,6</p>
-                        <h6>651 оценка</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
-            </div>
-
-            <!-- card 7 -->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p7.webp" alt="Электрическая зубная щётка" />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">2 884 ₽</p>
-                        <p><del>5 399 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Электрическая зубная щётка Vitality Pro Лиловая + 2 насадки</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,7</p>
-                        <h6>651 оценка</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
-            </div>
-
-            <!-- card 8 -->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p8.webp" alt="Матрас" />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">15 395 ₽</p>
-                        <p><del>86 000 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Матрас ортопедический с эффектом памяти 80x200 см</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,8</p>
-                        <h6>61 оценка</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
-            </div>
-
-            <!-- card 9-->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p9.webp" alt="Ночник " />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">7 528 ₽</p>
-                        <p><del>16 681 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Ночник с зарядной станцией и колонкой</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,4</p>
-                        <h6>992 оценка</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
-            </div>
-
-            <!-- card 10-->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p10.webp" alt="Куркума" />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">705 ₽</p>
-                        <p><del>1 270 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Куркума, Прополис, для иммунитета</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,7</p>
-                        <h6>651 оценка</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
-            </div>
-
-            <!-- card 11 -->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p11.webp" alt="Рюкзак кожаный" />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">1 843 ₽</p>
-                        <p><del>3 800 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Рюкзак кожаный</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,8</p>
-                        <h6>1 302 оценка</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
-            </div>
-
-            <!-- card 12 -->
-            <div class="card">
-                <div class="image-container">
-                    <img src="products/p12.webp" alt="Весы " />
-                    <div class="quick-view">Быстрый просмотр</div>
-                </div>
-                <div class="about">
-                    <div class="price">
-                        <p class="new">739 ₽</p>
-                        <p><del>2 017 ₽</del></p>
-                    </div>
-                    <div class="name">
-                        <h5>Весы напольные электронные с приложением для дома 180 кг</h5>
-                    </div>
-                    <div class="rate">
-                        <i class="fa-solid fa-star"></i>
-                        <p>4,9</p>
-                        <h6>51 941 оценка</h6>
-                    </div>
-                </div>
-                <button class="add-to-cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
-                </button>
-            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
         </div>
+
+        <!-- card 2 -->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p2.webp" alt="ночник" />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">533 ₽</p>
+              <p><del>2 000 ₽</del></p>
+            </div>
+            <div class="name">
+              <h5>Ночник звездное небо проектор космонавт подарок детский</h5>
+            </div>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,8</p>
+              <h6>нет оценок</h6>
+            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
+        </div>
+
+        <!-- card 3 -->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p3.webp" alt="airpods pro" />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">1 082 ₽</p>
+              <p><del>2 000 ₽</del></p>
+            </div>
+            <div class="name">
+              <h5>Наушники беспроводные на андроид и iPhone</h5>
+            </div>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,7</p>
+              <h6>651 оценка</h6>
+            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
+        </div>
+
+        <!-- card 4 -->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p4.webp" alt="планшет" />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">9 729 ₽</p>
+              <p><del>21 000 ₽</del></p>
+            </div>
+            <div class="name">
+              <h5>
+                Планшет андроид с клавиатурой и стилусом игровой 16/1024Гб
+              </h5>
+            </div>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,4</p>
+              <h6>651 оценка</h6>
+            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
+        </div>
+
+        <!-- card 5 -->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p5.webp" alt="Шапка " />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">625 ₽</p>
+              <p><del>1 574 ₽</del></p>
+            </div>
+            <div class="name">
+              <h5>Шапка детская вязаная демисезонная на завязках</h5>
+            </div>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,7</p>
+              <h6>651 оценка</h6>
+            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
+        </div>
+
+        <!-- card 6 -->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p6.webp" alt="Мультипекарь " />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">2 872 ₽</p>
+              <p><del>6 500 ₽</del></p>
+            </div>
+            <div class="name">
+              <h5>Мультипекарь 6 в 1, вафельница электрическая</h5>
+            </div>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,6</p>
+              <h6>651 оценка</h6>
+            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
+        </div>
+
+        <!-- card 7 -->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p7.webp" alt="Электрическая зубная щётка" />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">2 884 ₽</p>
+              <p><del>5 399 ₽</del></p>
+            </div>
+            <div class="name">
+              <h5>
+                Электрическая зубная щётка Vitality Pro Лиловая + 2 насадки
+              </h5>
+            </div>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,7</p>
+              <h6>651 оценка</h6>
+            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
+        </div>
+
+        <!-- card 8 -->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p8.webp" alt="Матрас" />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">15 395 ₽</p>
+              <p><del>86 000 ₽</del></p>
+            </div>
+            <div class="name">
+              <h5>Матрас ортопедический с эффектом памяти 80x200 см</h5>
+            </div>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,8</p>
+              <h6>61 оценка</h6>
+            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
+        </div>
+
+        <!-- card 9-->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p9.webp" alt="Ночник " />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">7 528 ₽</p>
+              <p><del>16 681 ₽</del></p>
+            </div>
+            <div class="name">
+              <h5>Ночник с зарядной станцией и колонкой</h5>
+            </div>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,4</p>
+              <h6>992 оценка</h6>
+            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
+        </div>
+
+        <!-- card 10-->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p10.webp" alt="Куркума" />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">705 ₽</p>
+              <p><del>1 270 ₽</del></p>
+            </div>
+            <div class="name">
+              <h5>Куркума, Прополис, для иммунитета</h5>
+            </div>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,7</p>
+              <h6>651 оценка</h6>
+            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
+        </div>
+
+        <!-- card 11 -->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p11.webp" alt="Рюкзак кожаный" />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">1 843 ₽</p>
+              <p><del>3 800 ₽</del></p>
+            </div>
+            <div class="name">
+              <h5>Рюкзак кожаный</h5>
+            </div>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,8</p>
+              <h6>1 302 оценка</h6>
+            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
+        </div>
+
+        <!-- card 12 -->
+        <div class="card">
+          <div class="image-container">
+            <img src="products/p12.webp" alt="Весы " />
+            <div class="quick-view">Быстрый просмотр</div>
+          </div>
+          <div class="about">
+            <div class="price">
+              <p class="new">739 ₽</p>
+              <p><del>2 017 ₽</del></p>
+            </div>
+            <div class="name">
+              <h5>Весы напольные электронные с приложением для дома 180 кг</h5>
+            </div>
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <p>4,9</p>
+              <h6>51 941 оценка</h6>
+            </div>
+          </div>
+          <button class="add-to-cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>Добавить в корзину
+          </button>
+        </div>
+      </div>
     </section>
 
     <div id="pagination" class="pagination"></div>
 
     <div id="product-modal" class="modal">
-        <div class="modal-content">
-            <span class="close">&times;</span>
-            <h2 class="modal-title"></h2>
-            <img class="modal-img" src="" alt="" />
-            <div class="modal-price">
-                <p class="new-price"></p>
-                <p class="old-price"></p>
-            </div>
-            <button class="add-to-cart-modal">Добавить в корзину</button>
-            <button class="buy-now">Купить Сейчас</button>
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2 class="modal-title"></h2>
+        <img class="modal-img" src="" alt="" />
+        <div class="modal-price">
+          <p class="new-price"></p>
+          <p class="old-price"></p>
         </div>
+        <button class="add-to-cart-modal">Добавить в корзину</button>
+        <button class="buy-now">Купить Сейчас</button>
+      </div>
     </div>
 
     <footer>
-        <div class="footer-container">
-            <div class="footer-section">
-                <h4>Покупателям</h4>
-                <ul>
-                    <li><a href="#">Как сделать заказ</a></li>
-                    <li><a href="#">Способы оплаты</a></li>
-                    <li><a href="#">Доставка</a></li>
-                    <li><a href="#">Возврат товара</a></li>
-                    <li><a href="#">Возврат денег</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>Компания</h4>
-                <ul>
-                    <li><a href="#">О нас</a></li>
-                    <li><a href="#">Реквизиты</a></li>
-                    <li><a href="#">Пресс-центр</a></li>
-                    <li><a href="#">Вакансии</a></li>
-                    <li><a href="#">Контакты</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>Мы в соцсетях</h4>
-                <div class="social-links">
-                    <a href="#"><i class="fab fa-vk"></i></a>
-                    <a href="#"><i class="fab fa-telegram"></i></a>
-                    <a href="#"><i class="fab fa-youtube"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                </div>
-            </div>
+      <div class="footer-container">
+        <div class="footer-section">
+          <h4>Покупателям</h4>
+          <ul>
+            <li><a href="#">Как сделать заказ</a></li>
+            <li><a href="#">Способы оплаты</a></li>
+            <li><a href="#">Доставка</a></li>
+            <li><a href="#">Возврат товара</a></li>
+            <li><a href="#">Возврат денег</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Компания</h4>
+          <ul>
+            <li><a href="#">О нас</a></li>
+            <li><a href="#">Реквизиты</a></li>
+            <li><a href="#">Пресс-центр</a></li>
+            <li><a href="#">Вакансии</a></li>
+            <li><a href="#">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Мы в соцсетях</h4>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-vk"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
 
-            <div class="footer-section">
-                <h4>Контакты</h4>
-                <div class="contact-info">
-                    <p>+7 (495) 123-45-67</p>
-                    <p>Москва, ул. Примерная, 123</p>
-                </div>
-            </div>
+        <div class="footer-section">
+          <h4>Контакты</h4>
+          <div class="contact-info">
+            <p>+7 (495) 123-45-67</p>
+            <p>Москва, ул. Примерная, 123</p>
+          </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Wildberries. Все права защищены</p>
-        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Wildberries. Все права защищены</p>
+      </div>
     </footer>
 
     <script src="js.js"></script>
-</body>
+  </body>
 </html>
